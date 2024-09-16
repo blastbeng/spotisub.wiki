@@ -1,4 +1,4 @@
-### Executing program
+## Executing program
 
 * Make sure you modify the parameters inside .env file
 * You'll need a spotify dev account on https://developer.spotify.com/dashboard
