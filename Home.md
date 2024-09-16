@@ -5,8 +5,8 @@ This wiki is a work in progress.
 Subtify is a playlist importer and manager, it works on every subsonic enabled media center.
 
 * Installing Subtify
-* * Docker
-* * Manual Installation
+> * * Docker
+> * * Manual Installation
 
 * Configuring Subtify
 * * Environment Variables
