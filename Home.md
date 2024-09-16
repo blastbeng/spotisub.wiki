@@ -10,13 +10,11 @@ Subtify is a playlist importer and manager, it works on every subsonic enabled m
 
 
 ## Configuring Subtify
-### Environment Variables
+### [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
 
 Integrations
  * Spotdl
  * Lidarr
 
-Rest API
- * Generate Endpoints
- * Import Endpoints
- * Database Endpoints
+## Rest API
+### Endpoints
