@@ -1,5 +1,3 @@
-## Environment Variables:
-
 | Name | Info | Default       | Mandatory     |
 | ------------- | ------------- | ------------- | ------------- |
 | SPOTIPY_CLIENT_ID      | Get this from https://developer.spotify.com/dashboard  | None | Yes |
