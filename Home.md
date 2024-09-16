@@ -8,8 +8,9 @@ Subtify is a playlist importer and manager, it works on every subsonic enabled m
 ### [Install Subtify using Docker](https://github.com/blastbeng/subtify/wiki/Install-Subtify-using-Docker)
 ### [Run Subtify using Docker](https://github.com/blastbeng/subtify/wiki/Run-Subtify-using-Docker)
 
-Configuring Subtify
- * Environment Variables
+
+## Configuring Subtify
+### Environment Variables
 
 Integrations
  * Spotdl
