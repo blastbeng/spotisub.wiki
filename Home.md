@@ -13,4 +13,4 @@ Subtify is a playlist importer and manager, it works on every subsonic enabled m
 ### [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
 
 ## Rest API
-### Endpoints
+### [Endpoints](https://github.com/blastbeng/subtify/wiki/Endpoints)
