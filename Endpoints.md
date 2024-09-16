@@ -1,3 +1,6 @@
+The Default API Endpoint Path is
+* http://127.0.0.1:50811
+
 | Endpoint | Details | Params |
 | ------------- | ------------- | ------------- |
 | /generate/artist_recommendations/<artist_name>/ | Generate artist recommendations playlists, if no artist is provided it will choose a random one from your library | None |
