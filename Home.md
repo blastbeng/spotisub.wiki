@@ -4,18 +4,18 @@ This wiki is a work in progress.
 
 Subtify is a playlist importer and manager, it works on every subsonic enabled media center.
 
-* Installing Subtify
-> * * Docker
-> * * Manual Installation
+Installing Subtify
+ * Docker
+ * Manual Installation
 
-* Configuring Subtify
-* * Environment Variables
+Configuring Subtify
+ * Environment Variables
 
-* Integrations
-* * Spotdl
-* * Lidarr
+Integrations
+ * Spotdl
+ * Lidarr
 
-* Rest API
-* * Generate Endpoints
-* * Import Endpoints
-* * Database Endpoints
+Rest API
+ * Generate Endpoints
+ * Import Endpoints
+ * Database Endpoints
