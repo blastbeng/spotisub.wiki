@@ -1,4 +1,4 @@
-Using the pushed docker image:
+## Using the pushed docker image:
 ```
 mkdir -p /opt/projects/subtify
 cd /opt/projects/subtify
@@ -11,7 +11,7 @@ Remember to modifiy the Environment variables inside docker-compose.yml.
 The docker image is available at https://hub.docker.com/r/blastbeng/subtify/tags
 
 
-Building the FlaskApp:
+## Building the FlaskApp:
 ```
 mkdir -p /opt/projects
 cd /opt/projects
