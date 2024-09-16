@@ -1,6 +1,6 @@
 ## Prerequisite
 
-* Create an APP on https://developer.spotify.com/dashboard and put this as redirect URI http://127.0.0.1:8080/
+Create an APP on https://developer.spotify.com/dashboard and put this as redirect URI http://127.0.0.1:8080/
 
 ## Using the pushed docker image:
 ```
