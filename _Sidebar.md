@@ -1,5 +1,8 @@
 [Home](https://github.com/blastbeng/subtify/wiki)
 
-Configuring Subtify
+Installing Subtify
 * [Install Subtify using Docker](https://github.com/blastbeng/subtify/wiki#install-subtify-using-docker)
 * [Run Subtify using Docker](https://github.com/blastbeng/subtify/wiki#run-subtify-using-docker)
+
+Configuring Subtify
+* [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
