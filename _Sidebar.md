@@ -6,3 +6,6 @@ Installing Subtify
 
 Configuring Subtify
 * [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
+
+Rest API
+* [Endpoints](https://github.com/blastbeng/subtify/wiki/Endpoints)
