@@ -99,7 +99,7 @@ services:
             - ndspotisubnet
         volumes:
             - "./cache:/home/user/spotisub/cache"
-            - "./spotdl:/home/user/spotisub/spotdl"
+        #    - "/music:/path/to/your/music" !!! REQUIRED IF USING SPOTDL !!!
         ports:
             - 50811:50811
         healthcheck:
