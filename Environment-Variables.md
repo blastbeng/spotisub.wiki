@@ -28,6 +28,8 @@
 | LIDARR_USE_SSL  | Set to 1 if you are using a SSL certificate | 0 | No |
 | LOG_LEVEL  | Log level | 40 | No |
 
-NOTE: Remember to add volume mapping to your music inside docker-compose file if enabling SPOTDL ("/music:/path/to/your/music") 
+### IMPORTANT NOTE
+Remember to add volume mapping to your music inside docker-compose file if enabling SPOTDL:
+- "/path/to/your/music:/music" 
 
 For spotdl format examples please refer to: [https://spotdl.github.io/spotify-downloader/usage/](https://spotdl.github.io/spotify-downloader/usage/) 
