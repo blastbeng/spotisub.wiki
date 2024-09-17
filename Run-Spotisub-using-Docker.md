@@ -5,21 +5,21 @@
 
 First run using the docker image:
 ```
-cd /opt/projects/subtify
-docker exec -it subtify bash
+cd /opt/projects/spotisub
+docker exec -it spotisub bash
 ./first_run.sh
 exit
 ```
 or
 ```
-cd /opt/projects/subtify
-docker exec -it subtify ./first_run.sh --interactive --tty
+cd /opt/projects/spotisub
+docker exec -it spotisub ./first_run.sh --interactive --tty
 ```
 This is necessary, to generate the cache file used by spotify authentication
 
 Run as Flask App with docker compose:
 ```
-cd /opt/projects/subtify
+cd /opt/projects/spotisub
 docker compose up
 ```
 
@@ -64,8 +64,8 @@ services:
             - ndsubtifynet
         labels:
             - "com.centurylinklabs.watchtower.enable=true"
-    subtify:
-        container_name: subtify
+    spotisub:
+        container_name: spotisub
         user: 1000:1000
         environment:
             - PUID=1000
@@ -89,16 +89,16 @@ services:
             - SPOTDL_ENABLED=0
             - SPOTDL_FORMAT="/music/{artist}/{artists} - {album} ({year}) - {track-number} - {title}.{output-ext}"
             - LOG_LEVEL=20
-        image: "blastbeng/subtify:latest"
+        image: "blastbeng/spotisub:latest"
         pull_policy: build
         build:
-          context: ./subtify
+          context: ./spotisub
           dockerfile: Dockerfile
         restart: always
         networks:
             - ndsubtifynet
         volumes:
-            - "./cache:/home/user/subtify/cache"
+            - "./cache:/home/user/spotisub/cache"
         ports:
             - 50811:50811
         healthcheck:
