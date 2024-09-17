@@ -1,10 +1,10 @@
-[Home](https://github.com/blastbeng/subtify/wiki)
+[Home](https://github.com/blastbeng/spotisub/wiki)
 
-Installing Subtify
-* [Install Subtify using Docker](https://github.com/blastbeng/subtify/wiki#install-subtify-using-docker)
-* [Run Subtify using Docker](https://github.com/blastbeng/subtify/wiki#run-subtify-using-docker)
+Installing Spotisub
+* [Install Spotisub using Docker](https://github.com/blastbeng/subtify/wiki#install-spotisub-using-docker)
+* [Run Subtify using Docker](https://github.com/blastbeng/subtify/wiki#run-spotisub-using-docker)
 
-Configuring Subtify
+Configuring Spotisub
 * [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
 
 Rest API
