@@ -28,7 +28,7 @@ docker compose up
 Sample docker-compose file using Navidrome
 
 Remember to always run the init sh as described before:
-* docker compose exec -it subtify /home/user/subtify/first_run.sh --interactive --tty
+* docker compose exec -it spotisub /home/user/spotisub/first_run.sh --interactive --tty
 
 ```
 services:
@@ -61,7 +61,7 @@ services:
                 max_attempts: 3
                 window: 120s
         networks:
-            - ndsubtifynet
+            - ndspotisubnet
         labels:
             - "com.centurylinklabs.watchtower.enable=true"
     spotisub:
@@ -96,7 +96,7 @@ services:
           dockerfile: Dockerfile
         restart: always
         networks:
-            - ndsubtifynet
+            - ndspotisubnet
         volumes:
             - "./cache:/home/user/spotisub/cache"
         ports:
@@ -109,5 +109,5 @@ services:
         labels:
             - "com.centurylinklabs.watchtower.enable=true"
 networks:
-  ndsubtifynet:
+  ndspotisubnet:
 ```
