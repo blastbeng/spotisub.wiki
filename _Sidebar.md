@@ -2,7 +2,7 @@
 
 Installing Spotisub
 * [Install Spotisub using Docker](https://github.com/blastbeng/subtify/wiki#install-spotisub-using-docker)
-* [Run Subtify using Docker](https://github.com/blastbeng/subtify/wiki#run-spotisub-using-docker)
+* [Run Spotisub using Docker](https://github.com/blastbeng/subtify/wiki#run-spotisub-using-docker)
 
 Configuring Spotisub
 * [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
