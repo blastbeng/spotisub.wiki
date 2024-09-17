@@ -99,6 +99,7 @@ services:
             - ndspotisubnet
         volumes:
             - "./cache:/home/user/spotisub/cache"
+            - "./spotdl:/home/user/spotisub/spotdl"
         ports:
             - 50811:50811
         healthcheck:
