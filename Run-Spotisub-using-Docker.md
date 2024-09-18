@@ -3,7 +3,7 @@
 * Make sure you modify the parameters inside .env file
 * You'll need a spotify dev account on https://developer.spotify.com/dashboard
 
-First run using the docker image:
+If you didn't use the recommended install script you will first need to run the init script:
 ```
 cd /opt/projects/spotisub
 docker exec -it spotisub bash
@@ -13,7 +13,7 @@ exit
 or
 ```
 cd /opt/projects/spotisub
-docker exec -it spotisub ./first_run.sh --interactive --tty
+docker exec -it spotisub ./first_run.sh
 ```
 This is necessary, to generate the cache file used by spotify authentication
 
