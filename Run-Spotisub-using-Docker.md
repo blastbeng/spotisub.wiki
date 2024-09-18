@@ -1,22 +1,5 @@
 ## Executing program
 
-* Make sure you modify the parameters inside .env file
-* You'll need a spotify dev account on https://developer.spotify.com/dashboard
-
-If you didn't use the recommended install script you will first need to run the init script:
-```
-cd /opt/projects/spotisub
-docker exec -it spotisub bash
-./first_run.sh
-exit
-```
-or
-```
-cd /opt/projects/spotisub
-docker exec -it spotisub ./first_run.sh
-```
-This is necessary, to generate the cache file used by spotify authentication
-
 Run as Flask App with docker compose:
 ```
 cd /opt/projects/spotisub
@@ -26,9 +9,6 @@ docker compose up
 ## Using with Navidrome
 
 Sample docker-compose file using Navidrome
-
-Remember to always run the init sh as described before:
-* docker compose exec -it spotisub /home/user/spotisub/first_run.sh --interactive --tty
 
 ```
 services:
