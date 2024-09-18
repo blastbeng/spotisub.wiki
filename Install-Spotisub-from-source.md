@@ -1,5 +1,6 @@
-Installing from source is useful if you want to use the latest features
-Latest features are usually available on the development branch.
+Installing from source is useful if you want to use the latest features.
+
+These are usually available on the development branch.
 
 ## Prerequisite
 
