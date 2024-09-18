@@ -25,7 +25,7 @@ If you are trying to call the APIs with an artist name like "AC/DC" or a playlis
 
 This will result in an error, as uwsgi will understand this as a path and responds with a 404 Not Found.
 
-# **Special chars must be encoded.** 
+## **Special chars must be encoded.** 
 
 
 
