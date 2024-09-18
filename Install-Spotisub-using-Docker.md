@@ -20,6 +20,26 @@ wget https://raw.githubusercontent.com/blastbeng/spotisub/main/docker-compose.ym
 docker compose pull
 ```
 
+* You'll need a spotify dev account on https://developer.spotify.com/dashboard
+
+Run the init script:
+```
+cd /opt/projects/spotisub
+docker compose up -d
+docker exec -it spotisub bash
+./first_run.sh
+exit
+docker compose down
+```
+or
+```
+docker compose up -d
+cd /opt/projects/spotisub
+docker exec -it spotisub ./first_run.sh
+docker compose down
+```
+This is necessary, to generate the cache file used by spotify authentication
+
 Remember to modifiy the Environment variables inside docker-compose.yml.
 
 The docker image is available at https://hub.docker.com/r/blastbeng/spotisub/tags
