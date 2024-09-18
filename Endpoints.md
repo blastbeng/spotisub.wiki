@@ -1,5 +1,5 @@
 The Default API Endpoint Path is
-* http://127.0.0.1:50811
+* http://127.0.0.1:5183
 
 | Endpoint | Details | Params |
 | ------------- | ------------- | ------------- |
