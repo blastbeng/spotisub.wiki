@@ -20,8 +20,6 @@ wget https://raw.githubusercontent.com/blastbeng/spotisub/main/docker-compose.ym
 docker compose pull
 ```
 
-* You'll need a spotify dev account on https://developer.spotify.com/dashboard
-
 Run the init script:
 ```
 cd /opt/projects/spotisub
