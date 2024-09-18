@@ -8,15 +8,17 @@ The Default API Endpoint Path is
 | /generate/artist_top_tracks/<artist_name>/ | Generate artist top tracks playlists, if no artist is provided it will choose a random one from your library | None |
 | /generate/artist_top_tracks/all/ | Generate top tracks playlists for all the artists in your library | None |
 | /generate/recommendations | Generate a random recommendations Playlist | None |
-| /import/user_playlist | import a random playlist from your spotify account | None |
+| /import/user_playlist/<playlist_name>/ | import a random playlist from your spotify account, if no playlist is provided it will choose a random one from your library | None |
 | /import/user_playlist/all | import all playlist from your spotify account | None |
 | /import/saved_tracks | import a playlist with all your saved tracks from your spotify account | None |
 | /database/unmatched_songs | show a json containing all the missing songs from your subsonic database | None |
 
 ## Known Issues
 
-If you are trying to import an artist like "AC/DC" the resulting url will be:
+If you are trying to call the APIs with an artist name like "AC/DC" or a playlist name like "2024/01/05" the resulting urls will be:
 `/generate/artist_top_tracks/AC/DC/`
+`/generate/artist_recommendations/AC/DC/`
+`/generate/user_playlist/2024/01/05/`
 
 This will result in an error, as uwsgi will understand this as a path and responds with a 404 Not Found.
 
