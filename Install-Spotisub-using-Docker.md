@@ -12,7 +12,7 @@ chmod +x ./install_spotisub_docker.sh
 The install script will ask for the needed parameters, take care of creating the working dir and the compose file.
 
 
-## Using the pushed docker image:
+## Manual installation:
 1. Pull the image:
 ```
 mkdir -p /opt/projects/spotisub
