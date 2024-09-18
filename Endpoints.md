@@ -15,7 +15,7 @@ The Default API Endpoint Path is
 
 ## Known Issues
 
-If you are trying to call the APIs with an artist name like "AC/DC" or a playlist name like "2024/01/05" the resulting urls will be:
+If you are trying to call the APIs with an artist name like "AC/DC" or a playlist name like "2024/01/05" the resulting endpoint will be generated as:
 
 ```
 /generate/artist_top_tracks/AC/DC/
