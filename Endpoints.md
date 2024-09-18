@@ -22,20 +22,28 @@ This will result in an error, as uwsgi will understand this as a path and respon
 Special chars must be encoded, depending on the client you're using:
 
 JavaScript:
-`let value = "example/data";`
-`let encodedValue = encodeURIComponent(value);`
+```
+let value = "example/data";
+let encodedValue = encodeURIComponent(value);
+```
 
 Python:
-`import urllib.parse`
+```
+import urllib.parse
 
-`value = "example/data"`
-`encodedValue = urllib.parse.quote_plus(value)`
+value = "example/data"
+encodedValue = urllib.parse.quote_plus(value)
+```
 
 Java:
-`import java.net.URLEncoder;`
-`String value = "example/data";`
-`String encodedValue = URLEncoder.encode(value, "UTF-8");`
+```
+import java.net.URLEncoder;
+String value = "example/data";
+String encodedValue = URLEncoder.encode(value, "UTF-8");
+```
 
 PHP:
-`$value = "example/data";`
-`$encodedValue = urlencode($value);`
+```
+$value = "example/data";
+$encodedValue = urlencode($value);
+```
