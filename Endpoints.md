@@ -19,7 +19,11 @@ If you are trying to import an artist like "AC/DC" the resulting url will be:
 `/generate/artist_top_tracks/AC/DC/`
 
 This will result in an error, as uwsgi will understand this as a path and responds with a 404 Not Found.
-Special chars must be encoded, depending on the client you're using:
+
+**Special chars must be encoded.** 
+
+
+Depending on the client you're using:
 
 JavaScript:
 ```
