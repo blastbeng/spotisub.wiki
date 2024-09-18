@@ -13,6 +13,7 @@ The install script will ask for the needed parameters, take care of creating the
 
 
 ## Using the pushed docker image:
+Pull the image:
 ```
 mkdir -p /opt/projects/spotisub
 cd /opt/projects/spotisub
