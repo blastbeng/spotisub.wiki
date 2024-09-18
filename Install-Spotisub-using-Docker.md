@@ -13,7 +13,7 @@ The install script will ask for the needed parameters, take care of creating the
 
 
 ## Using the pushed docker image:
-Pull the image:
+1. Pull the image:
 ```
 mkdir -p /opt/projects/spotisub
 cd /opt/projects/spotisub
@@ -21,16 +21,7 @@ wget https://raw.githubusercontent.com/blastbeng/spotisub/main/docker-compose.ym
 docker compose pull
 ```
 
-Run the init script:
-```
-cd /opt/projects/spotisub
-docker compose up -d
-docker exec -it spotisub bash
-./first_run.sh
-exit
-docker compose down
-```
-or
+2. Run the init script:
 ```
 docker compose up -d
 cd /opt/projects/spotisub
