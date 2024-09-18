@@ -16,9 +16,12 @@ The Default API Endpoint Path is
 ## Known Issues
 
 If you are trying to call the APIs with an artist name like "AC/DC" or a playlist name like "2024/01/05" the resulting urls will be:
-`/generate/artist_top_tracks/AC/DC/`
-`/generate/artist_recommendations/AC/DC/`
-`/generate/user_playlist/2024/01/05/`
+
+```
+/generate/artist_top_tracks/AC/DC/
+/generate/artist_recommendations/AC/DC/
+/generate/user_playlist/2024/01/05/
+```
 
 This will result in an error, as uwsgi will understand this as a path and responds with a 404 Not Found.
 
