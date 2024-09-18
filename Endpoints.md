@@ -23,15 +23,17 @@ This will result in an error, as uwsgi will understand this as a path and respon
 **Special chars must be encoded.** 
 
 
+
+
 Depending on the client you're using:
 
-JavaScript:
+JavaScript
 ```
 let value = "example/data";
 let encodedValue = encodeURIComponent(value);
 ```
 
-Python:
+Python
 ```
 import urllib.parse
 
@@ -39,14 +41,14 @@ value = "example/data"
 encodedValue = urllib.parse.quote_plus(value)
 ```
 
-Java:
+Java
 ```
 import java.net.URLEncoder;
 String value = "example/data";
 String encodedValue = URLEncoder.encode(value, "UTF-8");
 ```
 
-PHP:
+PHP
 ```
 $value = "example/data";
 $encodedValue = urlencode($value);
