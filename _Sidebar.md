@@ -6,6 +6,7 @@ Installing Spotisub
 
 Configuring Spotisub
 * [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
+* [Reverse Proxy](https://github.com/blastbeng/subtify/wiki/Spotisub-with-reverse-proxy)
 
 Rest API
 * [Endpoints](https://github.com/blastbeng/subtify/wiki/Endpoints)
