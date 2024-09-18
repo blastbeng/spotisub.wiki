@@ -33,14 +33,3 @@ This is necessary, to generate the cache file used by spotify authentication
 Remember to modifiy the Environment variables inside docker-compose.yml.
 
 The docker image is available at https://hub.docker.com/r/blastbeng/spotisub/tags
-
-
-## Building the FlaskApp using docker:
-```
-mkdir -p /opt/projects
-cd /opt/projects
-git clone https://github.com/blastbeng/spotisub
-cd spotisub
-cp .env.sample .env
-docker compose build
-```
