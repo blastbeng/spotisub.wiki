@@ -46,11 +46,7 @@ services:
             - "com.centurylinklabs.watchtower.enable=true"
     spotisub:
         container_name: spotisub
-        user: 1000:1000
         environment:
-            - PUID=1000
-            - PGID=1000
-            - TZ=Europe/Rome
             - SPOTIPY_CLIENT_ID=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
             - SPOTIPY_CLIENT_SECRET=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
             - SPOTIPY_REDIRECT_URI=http://127.0.0.1:8080/
