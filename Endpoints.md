@@ -11,7 +11,8 @@ The Default API Endpoint Path is
 | /import/user_playlist/<playlist_name>/ | import a random playlist from your spotify account, if no playlist is provided it will choose a random one from your library | None |
 | /import/user_playlist/all | import all playlist from your spotify account | None |
 | /import/saved_tracks | import a playlist with all your saved tracks from your spotify account | None |
-| /database/unmatched_songs | show a json containing all the missing songs from your subsonic database | None |
+| /database/playlist/unmatched | show a json containing all the playlists with missing songs from your subsonic database | None |
+| /database/playlist/all | show a json containing all the playlists from your subsonic database | None |
 
 ## Known Issues
 
