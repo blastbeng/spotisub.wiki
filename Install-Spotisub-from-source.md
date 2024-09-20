@@ -15,7 +15,7 @@ cd spotisub
 ```
 2. Change branch (Optional)
 ```
-git checkout dev
+git checkout other_branch_name
 ```
 3. Compile the docker image
 ```
