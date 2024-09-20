@@ -77,7 +77,7 @@ services:
             - "./cache:/home/user/spotisub/cache"
         #    - "/path/to/your/music:/music" !!! REQUIRED IF SPOTDL IS ENABLED !!!
         ports:
-            - 50811:50811
+            - 5183:5183
         healthcheck:
             test: curl -s http://127.0.0.1:5183/utils/healthcheck | grep -q 'Ok!' || exit 1
             interval: 30s
