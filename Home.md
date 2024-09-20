@@ -1,7 +1,5 @@
 Welcome to the Spotisub wiki!
 
-This wiki is a work in progress.
-
 Spotisub is a playlist importer and manager, it works on every subsonic enabled media center.
 
 ## Installing Spotisub
