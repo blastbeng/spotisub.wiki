@@ -33,3 +33,5 @@ This is necessary, to generate the cache file used by spotify authentication
 Remember to modifiy the Environment variables inside docker-compose.yml.
 
 The docker image is available at https://hub.docker.com/r/blastbeng/spotisub/tags
+
+NOTE: If you want to use the latest untested features, just use the **dev** tag inside your dockerfile
