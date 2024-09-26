@@ -9,5 +9,11 @@ Configuring Spotisub
 * [Environment Variables](https://github.com/blastbeng/subtify/wiki/Environment-Variables)
 * [Reverse Proxy](https://github.com/blastbeng/subtify/wiki/Spotisub-with-reverse-proxy)
 
+Dashboard
+* [Manage](https://github.com/blastbeng/subtify/wiki/Manage)
+* [Missing](https://github.com/blastbeng/subtify/wiki/Missing)
+* [Album](https://github.com/blastbeng/subtify/wiki/Album)
+* [Artist](https://github.com/blastbeng/subtify/wiki/Artist)
+
 Rest API
 * [Endpoints](https://github.com/blastbeng/subtify/wiki/Endpoints)
