@@ -12,5 +12,8 @@ Spotisub is a playlist importer and manager, it works on every subsonic enabled 
 ### [Environment Variables](https://github.com/blastbeng/spotisub/wiki/Environment-Variables)
 ### [Reverse Proxy](https://github.com/blastbeng/subtify/wiki/Spotisub-with-reverse-proxy)
 
+## CUI
+### [Dashboard](https://github.com/blastbeng/spotisub/wiki/Dashboard)
+
 ## Rest API
 ### [Endpoints](https://github.com/blastbeng/spotisub/wiki/Endpoints)
