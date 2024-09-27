@@ -9,4 +9,4 @@ In the future the Dashboard will be used to:
 * view logs
 * view running jobs.
 
-![image](https://github.com/user-attachments/assets/dd3e3239-8282-497c-9163-95b70e91664c)
+![image](https://github.com/user-attachments/assets/b864087f-1ca7-4506-8e2f-42aa3aaeb6c9)
