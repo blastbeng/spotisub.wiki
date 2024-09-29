@@ -11,3 +11,5 @@ The Default API Endpoint Path is
 
 Swagger available at:
 * http://127.0.0.1:5002/api/v1/docs/
+
+![image](https://github.com/user-attachments/assets/e0059fca-305d-41cd-8fa5-58818c6476f7)
