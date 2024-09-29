@@ -10,4 +10,4 @@ The Default API Endpoint Path is
 | /import/saved_tracks | Import a playlist with all your saved tracks from your spotify account | None |
 
 Swagger available at:
-* http://127.0.0.1:5183/api/v1/swagger.json
+* http://127.0.0.1:5002/api/v1/docs/
