@@ -55,9 +55,28 @@ http {
 		location = /spotisub {
 			return 301 https://$host/spotisub/;
 		}
-
+		
 		location /spotisub/ {
-			proxy_pass http://127.0.0.1:5183/;
+				rewrite ^/spotisub/(.*) /$1 break;
+				proxy_redirect  http://127.0.0.1:5183 /spotisub;
+				proxy_pass http://127.0.0.1:5183/;
+				proxy_http_version 1.1;
+				gzip off;
+				gunzip on;
+				proxy_set_header Accept-Encoding "";
+				proxy_set_header Connection $http_connection;
+				proxy_set_header Upgrade $http_upgrade;
+				sub_filter "src=\"/" "src=\"/spotisub/";
+				sub_filter "href=\"/" "href=\"/spotisub/";
+				sub_filter_once off;
+				sub_filter_types text/xml text/css text/javascript application/javascript;
+		}
+
+		location /socket.io/ {
+				proxy_pass http://127.0.0.1:5183/;
+				proxy_http_version 1.1;
+				proxy_set_header Connection $http_connection;
+				proxy_set_header Upgrade $http_upgrade;
 		}
 
 		# Use Let's Encrypt Certbot to manage SSL stuff!
@@ -66,32 +85,5 @@ http {
 		include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
 		ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 	}
-}
-```
-
-Another example:
-
-```
-location /spotisub/ {
-        rewrite ^/spotisub/(.*) /$1 break;
-        proxy_redirect  http://127.0.0.1:5811 /spotisub;
-        proxy_pass http://127.0.0.1:5811/;
-        proxy_http_version 1.1;
-        gzip off;
-        gunzip on;
-        proxy_set_header Accept-Encoding "";
-        proxy_set_header Connection $http_connection;
-        proxy_set_header Upgrade $http_upgrade;
-        sub_filter "src=\"/" "src=\"/spotisub/";
-        sub_filter "href=\"/" "href=\"/spotisub/";
-        sub_filter_once off;
-        sub_filter_types text/xml text/css text/javascript application/javascript;
-}
-
-location /socket.io/ {
-        proxy_pass http://127.0.0.1:5811/;
-        proxy_http_version 1.1;
-        proxy_set_header Connection $http_connection;
-        proxy_set_header Upgrade $http_upgrade;
 }
 ```
