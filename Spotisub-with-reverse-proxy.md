@@ -72,6 +72,8 @@ http {
 				sub_filter_types text/xml text/css text/javascript application/javascript;
 		}
 
+
+                #socket.io will clash with anything else using that path on your reverse proxy, this will be fixed in the future
 		location /socket.io/ {
 				proxy_pass http://127.0.0.1:5183/;
 				proxy_http_version 1.1;
